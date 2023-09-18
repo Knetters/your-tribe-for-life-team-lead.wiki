@@ -9,7 +9,7 @@ Vandaag stond in het thema van semantische html. Het groepje waar ik bij kwam ze
 Ik heb een aantal issues aangemaakt die misschien wat technischer zijn dan nodig is dus dat heb ik ook met ze besproken.
 <img width="1061" alt="Screenshot 2023-09-18 at 10 58 09" src="https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/459329a1-fb66-46cc-9a97-ffe0407589e2">
 
-
+Daarnaast hebben we het gehad over de rolverdeling in het team en hoe dat gaat. Er is nu iemand ziek die voor de JavaScript gezorgd heeft maar er zitten nog een paar kleine errors in.
 
 ## Dag 3, maandag 25-09-2023
 
