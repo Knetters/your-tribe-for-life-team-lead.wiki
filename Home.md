@@ -11,5 +11,13 @@ Ik heb een aantal issues aangemaakt die misschien wat technischer zijn dan nodig
 
 Daarnaast hebben we het gehad over de rolverdeling in het team en hoe dat gaat. Er is nu iemand ziek die voor de JavaScript gezorgd heeft maar er zitten nog een paar kleine errors in.
 
+## Dag 11, maandag 20-11-2023
+De eerstejaar hebben een styleguide gemaakt. Tijdens de les van de eerste jaars heeft Koop het gehad over het gebruik van eenheden in het maken van afstanden binnen de website. Zo is het gebuiken van xp bijvoorbeeld minder geliefd en wordt het aangeraden om eenheden zoals em, rem of pc te gebruiken.
+
+Aan de hand hiervan heb ik naar de code van een styleguide gekeken van een groepje eerstejaars. Hier heb ik wat issues aangemaakt en uitgelegd wat ik bedoel met alles wat ik schrijf. 
+
 <img width="920" alt="Screenshot 2023-11-20 at 11 16 43" src="https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/afadc84c-818f-4c80-8667-eb33a13373df">
+
+![image](https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/1960061b-e62b-4acc-9f4a-b3819edd9950)
+
 
