@@ -11,5 +11,5 @@ Ik heb een aantal issues aangemaakt die misschien wat technischer zijn dan nodig
 
 Daarnaast hebben we het gehad over de rolverdeling in het team en hoe dat gaat. Er is nu iemand ziek die voor de JavaScript gezorgd heeft maar er zitten nog een paar kleine errors in.
 
-## Dag 3, maandag 25-09-2023
+<img width="920" alt="Screenshot 2023-11-20 at 11 16 43" src="https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/afadc84c-818f-4c80-8667-eb33a13373df">
 
