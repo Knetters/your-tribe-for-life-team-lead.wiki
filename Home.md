@@ -16,8 +16,12 @@ De eerstejaar hebben een styleguide gemaakt. Tijdens de les van de eerste jaars 
 
 Aan de hand hiervan heb ik naar de code van een styleguide gekeken van een groepje eerstejaars. Hier heb ik wat issues aangemaakt en uitgelegd wat ik bedoel met alles wat ik schrijf. 
 
+Hier is een lijst met issues te zien:
 <img width="920" alt="Screenshot 2023-11-20 at 11 16 43" src="https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/afadc84c-818f-4c80-8667-eb33a13373df">
 
+En hier is te zien dat de eerstejaars ze hebben afgerond omdat ze ook snapte wat de bedoeling was.
 ![image](https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/1960061b-e62b-4acc-9f4a-b3819edd9950)
+![image](https://github.com/Knetters/your-tribe-for-life-team-lead/assets/60781257/76910d38-15ac-4eaf-9728-b76ec2e51f93)
+
 
 
